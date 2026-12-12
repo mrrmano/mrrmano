@@ -1,85 +1,105 @@
+<p align="center">
+  <img src="./assets/ascihand-removebg-preview.png" alt="Banner" width="100%">
+</p>
+
+<h1 align="center">Its MRrMano</h1>
+
+<h3 align="center">Cybersecurity - DFIR - SOC</h3>
+
+<p align="center">
+  <img src= https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=+%3E+Start+Debugging+The+Chaos;%3E+Code+Like+A+Menace;+%3E+If+It+Compiles%2C+It's++Staying;Just+Code+Nig alt="Typing SVG" />
+</p>
+
+<p align="center">
+Building reliable backend systems with clean architecture and scalable solutions.
+</p>
+
+
+##  <h2 align="center">🚀 About Me </h2>
+
+<img align="right" src="./assets/astro-removebg-preview.png" width="280" alt="Developer Illustration"/>
+
+**Shaddy**, Here  — a final-year Computer Engineering student focused on backend development.
+
+I enjoy building scalable, production-ready APIs with Python and continuously improving my understanding of real-world backend systems.
+
+Currently, I'm learning **FastAPI, PostgreSQL, SQLAlchemy, Docker, and Redis**, while sharpening my problem-solving skills through **Data Structures & Algorithms**.
+
+My goal is simple: write clean code, build reliable software, and grow into a software engineer who creates systems that last.
+
+<br clear="right"/>
+
+ <h2 align="center">🤝 Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/midnightshady">
+    <img src="https://skillicons.dev/icons?i=github" height="45" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/kaif-qureshi-999457339">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:kaifqureshi3672@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
+  </a>
+</p>
+
+<h2 align="center">💻 Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,docker,git,github,vscode,html,css,c,aws" />
+</p>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="48" alt="OpenCV" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="48" alt="TensorFlow" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="48" alt="Google Cloud" />
+</p>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
 <div align="center">
 
-# <img src="./avatar.jpg" width="120" alt="MRrMano pixel avatar"> Moamen Hamed Mohamed (MRrMano)
-
-### Aspiring SOC Analyst | Cybersecurity Student
-
-<img src="./cyber-workstation.jpg" width="100%" alt="Cybersecurity workstation">
-
-Cybersecurity student in Egypt targeting a **SOC Analyst internship**.
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-mrrmano.github.io-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://mrrmano.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mrrmano-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mrrmano)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-mrrmano-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/mrrmano)
-[![Medium](https://img.shields.io/badge/Medium-Mrrmano-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Mrrmano)
+<img src="https://streak-stats.demolab.com?user=midnightshady&theme=city_lights&hide_border=false&border_radius=5" height="150"/>
 
 </div>
 
-## About Me
+<h2 align="center">📈 Activity Graph</h2>
 
-I work with network traffic analysis, Linux, Python automation, Bash, log analysis, and defensive security fundamentals. I enjoy practical security learning and turning technical concepts into clear incident reports and hands-on labs.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=midnightshady&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
+</p>
 
-- 🔭 Seeking a **remote SOC Analyst internship**
-- 🌱 Learning log analysis, Wireshark, SIEM concepts, and incident response
-- 🧪 Practicing in a Kali / Parrot Linux home lab
-- 🎓 Teaching Python and Linux
-- 🥇 TryHackMe: **Top 15% globally**
-- 🌍 Arabic · English · French
+### 
+<h2 align="center">⌘ Commit Activity</h2>
 
-## Security & Automation Skills
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
 
-![Log Analysis](https://img.shields.io/badge/Log_Analysis-1B1F23?style=flat-square)
-![Endpoint Monitoring](https://img.shields.io/badge/Endpoint_Monitoring-1B1F23?style=flat-square)
-![Incident Response](https://img.shields.io/badge/Incident_Response-1B1F23?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
-![Hashcat](https://img.shields.io/badge/Hashcat-111111?style=flat-square)
-![Gobuster](https://img.shields.io/badge/Gobuster-111111?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph.svg">
 
-**Familiar with:** Splunk · CrowdStrike · Zeek · Active Directory · Vulnerability Management · GRC · Data Privacy · Cloud Security · Penetration Testing
+<p align="center">
+  <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
+</p>
 
-## Pinned Projects
+<h2 align="center">⌘ Philosophy</h2>
 
-| Project | Description |
-|---|---|
-| [PyShield VPN](https://github.com/mrrmano/pyshield-vpn) | Python VPN project with secure tunnels and encrypted communication. |
-| [NASA Space Apps](https://github.com/mrrmano/nasa-space-apps) | Interactive project developed for a NASA Space Apps challenge. |
-| [Cybersecurity Portfolio](https://github.com/mrrmano/mrrmano.github.io) | Portfolio, certifications, experience, and technical write-ups. |
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote"/>
+</p>
 
-## Certifications
 
-- Google Cybersecurity Professional Certificate — Google (2026)
-- Security Operations and Management — IBM (2026)
-- GRC and Data Privacy — IBM (2026)
-- Vulnerability Management — IBM (2026)
-- Cloud Security — IBM (2026)
-- Cybersecurity Fundamentals — IBM (2025)
-- Introduction to Critical Infrastructure Protection — OPSWAT (2026)
-- Introduction to Cybersecurity — Cisco (2025)
-- Cybersecurity Basics — Cybrary (2026)
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mrrmano&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrrmano&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mrrmano&theme=github-dark&hide_border=true" alt="GitHub streak">
-
-</div>
-
-## Contact
-
-[![Email](https://img.shields.io/badge/Email-moamenhamedmohamed%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moamenhamedmohamed@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-Download-2F81F7?style=for-the-badge&logo=googledrive&logoColor=white)](https://mrrmano.github.io/files/Moamen-Hamed-CV.pdf)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
